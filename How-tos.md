@@ -58,6 +58,11 @@ Once a pool has been created there are two steps required to allow liquidity pro
 
 ## Add tokens to Tokenlist
 
+### Request via Form
+Fill in this form and a member of the team will process your request. [https://forms.gle/vjuv9M3pY9YrFQZy5](https://forms.gle/vjuv9M3pY9YrFQZy5)
+
+### Request via Github
+
 1. If you're not a core repo contributor, [create a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) on our [Tokenlists](https://github.com/sobal/tokenlists) repo.
 1. Add the token address to the relevant network array in `src/tokenlists/sobal/tokens.ts`
 1. Push your branch to github and create a PR.
